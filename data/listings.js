@@ -947,7 +947,7 @@ module.exports = [
     description:
       "A quiet studio above a bookshop in Koramangala with one long window and a desk under it. You can walk to the forum in ten minutes, and the watchman will find you a cab at any hour.",
     amenities: ["Wi-Fi", "Free parking", "Breakfast", "Elevator", "City view"],
-    photos: ["https://commons.wikimedia.org/wiki/Special:FilePath/Lighting_of_Vidhana_Soudha.jpg?width=1280", "u:1496442226666-8d4d0e62e6e9", "u:1615529182904-14819c35db37"]
+    photos: ["https://commons.wikimedia.org/wiki/Special:FilePath/Koramangala_Junction.JPG?width=1280", "u:1496442226666-8d4d0e62e6e9", "u:1615529182904-14819c35db37"]
   },
   {
     id: "devaraja-heritage-house",
@@ -1157,7 +1157,7 @@ module.exports = [
     description:
       "A top-floor flat near the Kapaleeshwarar temple with a terrace full of potted jasmine. Santhome beach is a ten-minute walk and the filter coffee is treated as a serious matter.",
     amenities: ["Wi-Fi", "Balcony", "City view", "Kitchen", "Free parking"],
-    photos: ["https://commons.wikimedia.org/wiki/Special:FilePath/Chennai_Central.jpg?width=1280", "u:1514565131-fce0801e5785", "u:1567157577867-05ccb1388e66"]
+    photos: ["u:1522708323590-d24dbb6b0267", "u:1514565131-fce0801e5785", "u:1567157577867-05ccb1388e66"]
   },
   {
     id: "rue-suffren-loft",
@@ -1178,7 +1178,7 @@ module.exports = [
     description:
       "A loft above a bakery in the White Town, with tall shutters, a floor of old Athangudi tiles and a ceiling fan that ticks. The promenade is three minutes away and breakfast comes up from the shop below.",
     amenities: ["Wi-Fi", "Heating", "Washer", "Private entrance", "Breakfast"],
-    photos: ["https://commons.wikimedia.org/wiki/Special:FilePath/Aayi_Mandapam_in_Bharathi_Park%2C_Puducherry.jpg?width=1280", "u:1502005229762-cf1b2da7c5d6", "u:1618221195710-dd6b41faaea6"]
+    photos: ["u:1618221195710-dd6b41faaea6", "u:1502005229762-cf1b2da7c5d6", "u:1618221195710-dd6b41faaea6"]
   },
   {
     id: "dhanushkodi-road-sea-house",
@@ -1556,7 +1556,7 @@ module.exports = [
     description:
       "A farmhouse on the Krishna with mango trees and a boat tied at the bank. The new capital's buildings are across the water and the light on them at sunset is the whole reason to stay the night.",
     amenities: ["Garden", "Pet friendly", "Breakfast", "Kitchen", "Home-cooked meals"],
-    photos: ["https://commons.wikimedia.org/wiki/Special:FilePath/Highcourt_of_AP.jpg?width=1280", "u:1500595046743-cd271d694d30", "u:1499529112087-3cb3b73cec95"]
+    photos: ["u:1500382017468-9049fed747ef", "u:1500595046743-cd271d694d30", "u:1499529112087-3cb3b73cec95"]
   },
   {
     id: "besant-road-rooms",
@@ -1577,7 +1577,7 @@ module.exports = [
     description:
       "A simple guesthouse off Besant Road, close to the Kanaka Durga steps and the Prakasam barrage. Ask for the room at the back, because the road is loud until midnight.",
     amenities: ["Wi-Fi", "City view", "Kitchen", "Metro nearby", "Free parking"],
-    photos: ["https://commons.wikimedia.org/wiki/Special:FilePath/Prakasham_Barriage%2C_Vijayawada.jpg?width=1280", "u:1533050487297-09b450131914", "u:1567157577867-05ccb1388e66"]
+    photos: ["u:1621293954908-907159247fc8", "u:1533050487297-09b450131914", "u:1567157577867-05ccb1388e66"]
   },
   {
     id: "palolem-beach-hut",
@@ -2039,7 +2039,7 @@ module.exports = [
     description:
       "A loft above a shop two lanes from Sarafa Bazaar, so the night food street is at the bottom of the stairs. Rajwada is ten minutes away and the jalebi is worth the queue.",
     amenities: ["Wi-Fi", "Kitchenette", "Heating", "Private entrance", "Reading nook"],
-    photos: ["https://commons.wikimedia.org/wiki/Special:FilePath/Indore_Rajwada01.jpg?width=1280", "u:1522708323590-d24dbb6b0267", "u:1616486338812-3dadae4b4ace"]
+    photos: ["u:1518733057094-95b53143d2a7", "u:1522708323590-d24dbb6b0267", "u:1616486338812-3dadae4b4ace"]
   },
   {
     id: "ganga-aarti-rooms",
@@ -2270,7 +2270,7 @@ module.exports = [
     description:
       "A house in Sector 15 with a lawn, a cycle you can borrow and a very serious grid outside. The Rock Garden is two sectors over and it is genuinely hard to get lost.",
     amenities: ["Wi-Fi", "Elevator", "Balcony", "Air conditioning", "Kitchen"],
-    photos: ["https://commons.wikimedia.org/wiki/Special:FilePath/Open_Hand_monument%2C_Chandigarh.jpg?width=1280", "u:1567157577867-05ccb1388e66", "u:1621293954908-907159247fc8"]
+    photos: ["u:1600607687939-ce8a6c25118c", "u:1567157577867-05ccb1388e66", "u:1621293954908-907159247fc8"]
   },
   {
     id: "pol-house-old-city",
@@ -2333,7 +2333,7 @@ module.exports = [
     description:
       "A ground-floor flat in Ballygunge with a garden, high ceilings and a piano nobody plays. The tram to Park Street goes from the corner and the coffee house is a ten-minute walk.",
     amenities: ["Wi-Fi", "Elevator", "Security", "Breakfast", "Balcony"],
-    photos: ["https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata_maidan.jpg?width=1280", "u:1522708323590-d24dbb6b0267", "u:1567157577867-05ccb1388e66"]
+    photos: ["u:1616486338812-3dadae4b4ace", "u:1522708323590-d24dbb6b0267", "u:1567157577867-05ccb1388e66"]
   },
   {
     id: "happy-valley-tea-house",
@@ -2459,7 +2459,7 @@ module.exports = [
     description:
       "A house two lanes from the beach with a terrace and a kitchen you can use. The Jagannath temple is fifteen minutes on foot and the beach is empty before eight.",
     amenities: ["Wi-Fi", "Washer", "Balcony", "Free parking", "Air conditioning"],
-    photos: ["https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Jagannath_temple.jpg?width=1280", "u:1564507592333-c60657eea523", "u:1616486338812-3dadae4b4ace"]
+    photos: ["u:1507525428034-b723cf961d3e", "u:1564507592333-c60657eea523", "u:1616486338812-3dadae4b4ace"]
   },
   {
     id: "lingaraj-temple-cottage",
