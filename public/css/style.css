@@ -243,6 +243,9 @@ img { display: block; max-width: 100%; }
   transition: background 0.15s ease;
 }
 .hero-search button:hover { background: var(--accent-dark); }
+.hero-search.is-busy { opacity: 0.92; }
+.hero-search button.is-busy,
+.hero-search button[disabled] { background: var(--accent-dark); cursor: progress; }
 
 .hero-examples {
   display: flex;
@@ -545,6 +548,8 @@ a.chip:hover { border-color: var(--accent); color: var(--accent); }
   gap: 8px;
 }
 .notice-warn { background: #fdf0dc; color: #7a4f0c; }
+.notice-place { background: #eaf1fb; color: #22406f; }
+.notice-place strong { font-weight: 600; margin-right: 2px; }
 
 /* --------------------------------------------------------------- detail */
 
