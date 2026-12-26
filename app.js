@@ -75,7 +75,7 @@ app.listen(PORT, () => {
   const providerInfo = ai.provider();
   const searchMode =
     providerInfo.name === 'none'
-      ? 'keyword matching (no API key set)'
+      ? 'built-in matching'
       : `${providerInfo.name} ${providerInfo.model}`;
   console.log(`WanderLust running on http://localhost:${PORT}`);
   console.log(`Search mode: ${searchMode}`);
