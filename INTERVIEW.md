@@ -64,10 +64,10 @@ timeout via `AbortSignal.timeout`, so a hanging provider cannot hang the page.
 `lib/keyword-search.js` does two things. `parse()` turns the sentence into filters: category
 synonyms, price phrases ("under 8000", "cheap", "luxury"), guest counts ("for two", "family of
 four"), and amenity words, matched with word boundaries so "ac" does not match "place".
-`scoreListing()` then scores every stay: category match +40, each matched amenity +9, place match
-+22, price and guest fits rewarded, violations penalised hard enough that they sink. The top
-matches come back with a generated reason line. It is not clever, but it is predictable, and it
-explains itself.
+`scoreListing()` then scores every stay: category match +40, each matched amenity +9, a stay in
+the city the sentence named +500, in the same state +140, price and guest fits rewarded,
+violations penalised hard enough that they sink. The top matches come back with a generated
+reason line. It is not clever, but it is predictable, and it explains itself.
 
 **9. How does it choose between OpenAI, Gemini and keyword?**
 
@@ -84,9 +84,11 @@ otherwise leak it into the page. `.env` is in `.gitignore`.
 
 **11. What happens with no key at all?**
 
-The site works. `provider()` returns `none`, search runs on keywords, and both the home page and
-the results page say "keyword mode: no API key is set". That was a requirement: the project has
-to run for anyone who clones it, without an account anywhere.
+The site works. `provider()` returns `none`, search runs on the matcher built into the site, and
+both the home page and the results page say "Smart matching". With a key they name the provider
+and the model instead. Nothing on the page advertises a missing key: the project has to run for
+anyone who clones it, without an account anywhere, and that should read as a feature, not as
+something unfinished.
 
 **12. How are the eight categories wired up? What breaks if I add a ninth?**
 
@@ -193,3 +195,16 @@ took more thought than the happy path. What I would do differently: I would writ
 parser first and the model prompt second, because the parser forces you to name exactly which
 signals matter (category, price, guests, amenities), and that becomes the schema the model fills
 in. The prompt got much simpler once that schema existed.
+
+**26. What happens if someone searches for a city you do not have?**
+
+`lib/places.js` holds every city, state and country the catalogue covers, built from
+`data/listings.js`, plus the places people ask for that we do not cover yet (Bangalore, London,
+Delhi, Chennai...) mapped to their state and country. `detect()` finds the most specific place in
+the sentence, with aliases (Bengaluru/Bangalore, Bombay/Mumbai, Coorg/Kodagu). Search then answers
+at that level: stays in the city if we have them, otherwise a plain "No stays in Bangalore yet"
+and the closest stays in that state, then that country. It never fills the page with a
+high-rated stay from somewhere unrelated, which is what the earlier version did: with nothing
+scoring above zero it fell back to the top four by rating, so "Bangalore" returned a castle in
+Germany. The same guard sits in `lib/ai.js`: if the model picks a stay outside the place the
+sentence named, the place-aware matcher answers instead.
