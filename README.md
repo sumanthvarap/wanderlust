@@ -16,8 +16,11 @@ a count, and each stay has its own page.
   matching stays, plus a one-line reason for each result written by the model.
 - **Filters** by minimum price, maximum price and guest count, with sorting by price or rating.
 - **A detail page for every stay**: photo gallery, description, amenities, host, similar stays.
-- **Runs with no API key.** Without a key the search falls back to keyword matching, and the
-  page says so. With a key it uses OpenAI (or Gemini) and says that instead.
+- **Runs with no API key.** Without a key the search uses the matching built into the site and
+  the page shows "Smart matching". With a key it uses OpenAI (or Gemini) and names the model.
+- **Place-aware results.** A place in the sentence decides the answer. If there is no stay there
+  yet, the page says "No stays in Bangalore yet" and shows the closest stays by state or country,
+  never an unrelated one from somewhere else. Alternate names work: Bengaluru, Bombay, Kodagu.
 - **Responsive**: the same pages work on a phone.
 
 ## Stack
@@ -60,8 +63,8 @@ The search has three modes and picks the best one available at startup:
    OPENAI_API_KEY=sk-...
    ```
 
-3. Restart with `npm start`. The home page now says "Search is running on OpenAI ..." instead
-   of "keyword mode".
+3. Restart with `npm start`. The home page now says "Search is running on OpenAI ..." and the
+   results page names the model instead of saying "Smart matching".
 
 `OPENAI_MODEL` sets the model (default `gpt-6-luna`, the cheapest current model at the time of
 writing). Any model your account has works; if one is rejected, the request is retried once on
