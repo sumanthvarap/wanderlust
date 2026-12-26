@@ -12,6 +12,82 @@ Wikimedia Commons photos keep their own license, listed below with the author.
 | Thuringia Eisenach asv2020-07 img23 Wartburg Castle.jpg | A.Savin | FAL | [Thuringia Eisenach asv2020-07 img23 Wart](https://commons.wikimedia.org/wiki/File:Thuringia_Eisenach_asv2020-07_img23_Wartburg_Castle.jpg) |
 | Menshikovsky Palace in Oranienbaum 01.jpg | Florstein (Telegram:WikiPhoto.Space) | CC BY-SA 4.0 | [Menshikovsky Palace in Oranienbaum 01.jp](https://commons.wikimedia.org/wiki/File:Menshikovsky_Palace_in_Oranienbaum_01.jpg) |
 
+| Sabarmati riverside.jpg | Tarun802 | CC BY-SA 4.0 | [Sabarmati riverside.jpg](https://commons.wikimedia.org/wiki/File:Sabarmati_riverside.jpg) |
+| Alappuzha Boat Beauty W.jpg | Augustus Binu/ facebook | CC BY-SA 3.0 | [Alappuzha Boat Beauty W.jpg](https://commons.wikimedia.org/wiki/File:Alappuzha_Boat_Beauty_W.jpg) |
+| Highcourt of AP.jpg | iMahesh | CC BY-SA 4.0 | [Highcourt of AP.jpg](https://commons.wikimedia.org/wiki/File:Highcourt_of_AP.jpg) |
+| Golden Temple Amritsar Gurudwara (cropped).jpg | Shubhashish | CC BY-SA 4.0 | [Golden Temple Amritsar Gurudwara (crop](https://commons.wikimedia.org/wiki/File:Golden_Temple_Amritsar_Gurudwara_%28cropped%29.jpg) |
+| Araku-valley.jpg | Eswararaokenguva | CC BY-SA 4.0 | [Araku-valley.jpg](https://commons.wikimedia.org/wiki/File:Araku-valley.jpg) |
+| Aurangabad, Bibi Ka Maqbara, mausoleo per la prima moglie di aurangzaeb Dilras Banu Begum, 1660-69 ca., corpo centrale e minareti 03.jpg | Sailko | CC BY 3.0 | [Aurangabad, Bibi Ka Maqbara, mausoleo ](https://commons.wikimedia.org/wiki/File:Aurangabad%2C_Bibi_Ka_Maqbara%2C_mausoleo_per_la_prima_moglie_di_aurangzaeb_Dilras_Banu_Begum%2C_1660-69_ca.%2C_corpo_centrale_e_minareti_03.jpg) |
+| UB City towers, Bangalore (2025).jpg | Gpkp | CC BY-SA 4.0 | [UB City towers, Bangalore (2025).jpg](https://commons.wikimedia.org/wiki/File:UB_City_towers%2C_Bangalore_%282025%29.jpg) |
+| Upper Lake, Bhopal, M.P.jpg | Sgbot321 | CC BY-SA 4.0 | [Upper Lake, Bhopal, M.P.jpg](https://commons.wikimedia.org/wiki/File:Upper_Lake%2C_Bhopal%2C_M.P.jpg) |
+| Bhubaneswar skyline 121224.jpg | Ashok3932 | CC BY-SA 4.0 | [Bhubaneswar skyline 121224.jpg](https://commons.wikimedia.org/wiki/File:Bhubaneswar_skyline_121224.jpg) |
+| Open Hand monument, Chandigarh.jpg | Raakesh Blokhra | CC BY-SA 2.0 | [Open Hand monument, Chandigarh.jpg](https://commons.wikimedia.org/wiki/File:Open_Hand_monument%2C_Chandigarh.jpg) |
+| Chennai Central.jpg | jamal haider from india | CC BY-SA 2.0 | [Chennai Central.jpg](https://commons.wikimedia.org/wiki/File:Chennai_Central.jpg) |
+| NohKaLikai Falls V2 Wiki.jpg | Vikramjit Kakati | CC BY-SA 4.0 | [NohKaLikai Falls V2 Wiki.jpg](https://commons.wikimedia.org/wiki/File:NohKaLikai_Falls_V2_Wiki.jpg) |
+| Shola Grasslands and forests in the Kudremukh National Park, Western Ghats, Karnataka.jpg | Karunakar Rayker | CC BY 2.0 | [Shola Grasslands and forests in the Ku](https://commons.wikimedia.org/wiki/File:Shola_Grasslands_and_forests_in_the_Kudremukh_National_Park%2C_Western_Ghats%2C_Karnataka.jpg) |
+| Coonoor.JPG | Robinder Uppal | CC BY-SA 3.0 | [Coonoor.JPG](https://commons.wikimedia.org/wiki/File:Coonoor.JPG) |
+| Tadiandamol Valley, Western Ghats.jpg | Jyotirmoy | CC BY-SA 4.0 | [Tadiandamol Valley, Western Ghats.jpg](https://commons.wikimedia.org/wiki/File:Tadiandamol_Valley%2C_Western_Ghats.jpg) |
+| DarjeelingTrainFruitshop (2).jpg | Arne Hückelheim | CC BY-SA 4.0 | [DarjeelingTrainFruitshop (2).jpg](https://commons.wikimedia.org/wiki/File:DarjeelingTrainFruitshop_%282%29.jpg) |
+| Dehradun view from maggi point.jpg | Anandsingh444 | CC BY-SA 4.0 | [Dehradun view from maggi point.jpg](https://commons.wikimedia.org/wiki/File:Dehradun_view_from_maggi_point.jpg) |
+| Jama Masjid 2011.jpg | Marcin Białek | CC BY-SA 4.0 | [Jama Masjid 2011.jpg](https://commons.wikimedia.org/wiki/File:Jama_Masjid_2011.jpg) |
+| Dharamshala 03 (Cropped).jpg | Amit Phulera | CC BY-SA 4.0 | [Dharamshala 03 (Cropped).jpg](https://commons.wikimedia.org/wiki/File:Dharamshala_03_%28Cropped%29.jpg) |
+| Kangch-Goechala.jpg | Ashinpt at enwiki | CC BY-SA 3.0 | [Kangch-Goechala.jpg](https://commons.wikimedia.org/wiki/File:Kangch-Goechala.jpg) |
+| BeachFun.jpg | Sam 8393 | CC BY-SA 4.0 | [BeachFun.jpg](https://commons.wikimedia.org/wiki/File:BeachFun.jpg) |
+| Delight india.jpg | Aleksriis | CC BY-SA 4.0 | [Delight india.jpg](https://commons.wikimedia.org/wiki/File:Delight_india.jpg) |
+| Gulmarg gondola.JPG | Arup1981 | CC BY-SA 4.0 | [Gulmarg gondola.JPG](https://commons.wikimedia.org/wiki/File:Gulmarg_gondola.JPG) |
+| Gwalior Fort front.jpg | Anuppyr007 | CC BY-SA 4.0 | [Gwalior Fort front.jpg](https://commons.wikimedia.org/wiki/File:Gwalior_Fort_front.jpg) |
+| Wide angle of Galigopuram of Virupaksha Temple, Hampi (04) (cropped).jpg | iMahesh | CC BY-SA 4.0 | [Wide angle of Galigopuram of Virupaksh](https://commons.wikimedia.org/wiki/File:Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg) |
+| Ganga aarti haridwar 01.jpg | pavankunar | CC BY-SA 4.0 | [Ganga aarti haridwar 01.jpg](https://commons.wikimedia.org/wiki/File:Ganga_aarti_haridwar_01.jpg) |
+| Havelock, Andaman & Nicobar Islands.JPG | Dr. K. Vedhagiri | CC BY-SA 3.0 | [Havelock, Andaman & Nicobar Islands.JP](https://commons.wikimedia.org/wiki/File:Havelock%2C_Andaman_%26_Nicobar_Islands.JPG) |
+| Aerial view of Durgam cheruvu and Hitech CIty.jpg | iMahesh | CC BY-SA 4.0 | [Aerial view of Durgam cheruvu and Hite](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Durgam_cheruvu_and_Hitech_CIty.jpg) |
+| Indore Rajwada01.jpg | DeepakNigam | CC BY-SA 4.0 | [Indore Rajwada01.jpg](https://commons.wikimedia.org/wiki/File:Indore_Rajwada01.jpg) |
+| East facade Hawa Mahal Jaipur from ground level (July 2022) - img 01.jpg | Chainwit. | CC BY-SA 4.0 | [East facade Hawa Mahal Jaipur from gro](https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg) |
+| Jaisalmer Fort.jpg | Adrian Sulc | CC BY-SA 3.0 | [Jaisalmer Fort.jpg](https://commons.wikimedia.org/wiki/File:Jaisalmer_Fort.jpg) |
+| Mehrangarh Fort sanhita.jpg | Sanhitasinha | CC BY-SA 4.0 | [Mehrangarh Fort sanhita.jpg](https://commons.wikimedia.org/wiki/File:Mehrangarh_Fort_sanhita.jpg) |
+| Vivekananda Rock Memorial, Kanyakumari.jpg | Ravivg5 | CC BY-SA 3.0 | [Vivekananda Rock Memorial, Kanyakumari](https://commons.wikimedia.org/wiki/File:Vivekananda_Rock_Memorial%2C_Kanyakumari.jpg) |
+| Beauty of Kaziranga National Park.jpg | Diganta Talukdar | CC BY-SA 4.0 | [Beauty of Kaziranga National Park.jpg](https://commons.wikimedia.org/wiki/File:Beauty_of_Kaziranga_National_Park.jpg) |
+| 1 Khajuraho.jpg | PLBechly | CC BY-SA 4.0 | [1 Khajuraho.jpg](https://commons.wikimedia.org/wiki/File:1_Khajuraho.jpg) |
+| Kochi Skyline.jpg | Fsquares (The Ibrahims) | CC BY-SA 4.0 | [Kochi Skyline.jpg](https://commons.wikimedia.org/wiki/File:Kochi_Skyline.jpg) |
+| Boating in Kodaikanal Lake with Mist.jpg | KARTY JazZ | CC BY-SA 4.0 | [Boating in Kodaikanal Lake with Mist.j](https://commons.wikimedia.org/wiki/File:Boating_in_Kodaikanal_Lake_with_Mist.jpg) |
+| Kolkata maidan.jpg | NalGup20 | CC BY-SA 4.0 | [Kolkata maidan.jpg](https://commons.wikimedia.org/wiki/File:Kolkata_maidan.jpg) |
+| Kovalam beach trivandrum kerala.jpg | Georgeumartin | CC BY-SA 4.0 | [Kovalam beach trivandrum kerala.jpg](https://commons.wikimedia.org/wiki/File:Kovalam_beach_trivandrum_kerala.jpg) |
+| Leh City seen from Shanti Stupa.JPG | Anirvan Shukla | CC BY-SA 3.0 | [Leh City seen from Shanti Stupa.JPG](https://commons.wikimedia.org/wiki/File:Leh_City_seen_from_Shanti_Stupa.JPG) |
+| Tiger Valley Bridge view 3.jpg | Cppfront | CC0 | [Tiger Valley Bridge view 3.jpg](https://commons.wikimedia.org/wiki/File:Tiger_Valley_Bridge_view_3.jpg) |
+| Meenakshi Amman West Tower.jpg | KennyOMG | CC BY-SA 4.0 | [Meenakshi Amman West Tower.jpg](https://commons.wikimedia.org/wiki/File:Meenakshi_Amman_West_Tower.jpg) |
+| MAHABALESWAR LANDSCAPE.jpg | Amitban77 | CC BY 4.0 | [MAHABALESWAR LANDSCAPE.jpg](https://commons.wikimedia.org/wiki/File:MAHABALESWAR_LANDSCAPE.jpg) |
+| Growing skylines of the Mangalore CBD region.jpg | Znyk | CC BY-SA 4.0 | [Growing skylines of the Mangalore CBD ](https://commons.wikimedia.org/wiki/File:Growing_skylines_of_the_Mangalore_CBD_region.jpg) |
+| Mount Abu.jpg | Andreas Kleemann | CC BY-SA 3.0 de | [Mount Abu.jpg](https://commons.wikimedia.org/wiki/File:Mount_Abu.jpg) |
+| Mumbai Bandra-Worli Sea Link.jpg | Rutiknatekar | CC BY-SA 4.0 | [Mumbai Bandra-Worli Sea Link.jpg](https://commons.wikimedia.org/wiki/File:Mumbai_Bandra-Worli_Sea_Link.jpg) |
+| Munnar Overview.jpg | Kondephy | CC BY-SA 4.0 | [Munnar Overview.jpg](https://commons.wikimedia.org/wiki/File:Munnar_Overview.jpg) |
+| Mussoorie Snow Over Dehradun (14831297545).jpg | Paul Hamilton | CC BY-SA 2.0 | [Mussoorie Snow Over Dehradun (14831297](https://commons.wikimedia.org/wiki/File:Mussoorie_Snow_Over_Dehradun_%2814831297545%29.jpg) |
+| Mysore Palace Morning.jpg | Muhammad Mahdi Karim | GFDL 1.2 | [Mysore Palace Morning.jpg](https://commons.wikimedia.org/wiki/File:Mysore_Palace_Morning.jpg) |
+| Ooty lake.jpg | Vinayaraj | CC BY-SA 3.0 | [Ooty lake.jpg](https://commons.wikimedia.org/wiki/File:Ooty_lake.jpg) |
+| Chaturbhuj Temple, Orchha.jpg | Yann (talk) | CC BY-SA 4.0 | [Chaturbhuj Temple, Orchha.jpg](https://commons.wikimedia.org/wiki/File:Chaturbhuj_Temple%2C_Orchha.jpg) |
+| Pachmarhi valley Madhya Pradesh INDIA.jpg | Abhayashok | CC BY-SA 3.0 | [Pachmarhi valley Madhya Pradesh INDIA.](https://commons.wikimedia.org/wiki/File:Pachmarhi_valley_Madhya_Pradesh_INDIA.jpg) |
+| LiddarRiverJhelum.jpeg | Unknown | CC0 | [LiddarRiverJhelum.jpeg](https://commons.wikimedia.org/wiki/File:LiddarRiverJhelum.jpeg) |
+| Palolem Beach, South Goa.jpg | iMahesh | CC BY-SA 4.0 | [Palolem Beach, South Goa.jpg](https://commons.wikimedia.org/wiki/File:Palolem_Beach%2C_South_Goa.jpg) |
+| Aayi Mandapam in Bharathi Park, Puducherry.jpg | iMahesh | CC BY-SA 4.0 | [Aayi Mandapam in Bharathi Park, Puduch](https://commons.wikimedia.org/wiki/File:Aayi_Mandapam_in_Bharathi_Park%2C_Puducherry.jpg) |
+| Pune West skyline - March 2017.jpg | Ujjawal.Gayakwad | CC BY-SA 4.0 | [Pune West skyline - March 2017.jpg](https://commons.wikimedia.org/wiki/File:Pune_West_skyline_-_March_2017.jpg) |
+| Shri Jagannath temple.jpg | Prachites | CC BY-SA 3.0 | [Shri Jagannath temple.jpg](https://commons.wikimedia.org/wiki/File:Shri_Jagannath_temple.jpg) |
+| Pushkar.jpg | Bernard Gagnon | CC BY-SA 3.0 | [Pushkar.jpg](https://commons.wikimedia.org/wiki/File:Pushkar.jpg) |
+| Rameswaram Morning.jpg | Prasanth C7 | CC0 | [Rameswaram Morning.jpg](https://commons.wikimedia.org/wiki/File:Rameswaram_Morning.jpg) |
+| Rann of Kutch - White Desert.jpg | Superfast1111 | CC BY-SA 3.0 | [Rann of Kutch - White Desert.jpg](https://commons.wikimedia.org/wiki/File:Rann_of_Kutch_-_White_Desert.jpg) |
+| Elephant Falls II, Shillong.jpg | Prasanta Kr Dutta | CC BY-SA 4.0 | [Elephant Falls II, Shillong.jpg](https://commons.wikimedia.org/wiki/File:Elephant_Falls_II%2C_Shillong.jpg) |
+| Landscape of Shimla , Himachal Pradesh.jpg | Navneet Sharma | CC BY-SA 4.0 | [Landscape of Shimla , Himachal Pradesh](https://commons.wikimedia.org/wiki/File:Landscape_of_Shimla_%2C_Himachal_Pradesh.jpg) |
+| Dal Lake Hazratbal Srinagar.jpg | Suhail Skindar Sofi | CC BY-SA 4.0 | [Dal Lake Hazratbal Srinagar.jpg](https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg) |
+| Thekkady.jpg | Jigyasu | CC BY-SA 4.0 | [Thekkady.jpg](https://commons.wikimedia.org/wiki/File:Thekkady.jpg) |
+| Tirumala 090615.jpg | Nikhilb239 | CC BY-SA 4.0 | [Tirumala 090615.jpg](https://commons.wikimedia.org/wiki/File:Tirumala_090615.jpg) |
+| Evening view, City Palace, Udaipur.jpg | Geri from Biel/Bienne, Schweiz | CC BY-SA 2.0 | [Evening view, City Palace, Udaipur.jpg](https://commons.wikimedia.org/wiki/File:Evening_view%2C_City_Palace%2C_Udaipur.jpg) |
+| Udupi Krishna Temple.jpg | (WT-en) Ravikiran Rao | CC BY-SA 4.0 | [Udupi Krishna Temple.jpg](https://commons.wikimedia.org/wiki/File:Udupi_Krishna_Temple.jpg) |
+| Varanasi, India, Ghats, Cremation ceremony in progress.jpg | Vyacheslav Argenberg | CC BY 4.0 | [Varanasi, India, Ghats, Cremation cere](https://commons.wikimedia.org/wiki/File:Varanasi%2C_India%2C_Ghats%2C_Cremation_ceremony_in_progress.jpg) |
+| Varkala Beach, Varkala, Kerala.jpg | Devender Goyal | CC BY-SA 4.0 | [Varkala Beach, Varkala, Kerala.jpg](https://commons.wikimedia.org/wiki/File:Varkala_Beach%2C_Varkala%2C_Kerala.jpg) |
+| Prakasham Barriage, Vijayawada.jpg | Luke John | CC BY-SA 4.0 | [Prakasham Barriage, Vijayawada.jpg](https://commons.wikimedia.org/wiki/File:Prakasham_Barriage%2C_Vijayawada.jpg) |
+| Pondicherry-Rock beach aerial view.jpg | Karthik Easvur | CC BY-SA 3.0 | [Pondicherry-Rock beach aerial view.jpg](https://commons.wikimedia.org/wiki/File:Pondicherry-Rock_beach_aerial_view.jpg) |
+| Kakatiya Kala Thoranam 09.jpg | Torchtelangana | CC BY-SA 4.0 | [Kakatiya Kala Thoranam 09.jpg](https://commons.wikimedia.org/wiki/File:Kakatiya_Kala_Thoranam_09.jpg) |
+| Blue, Green & White.jpg | Karkiabhijeet | CC BY-SA 4.0 | [Blue, Green & White.jpg](https://commons.wikimedia.org/wiki/File:Blue%2C_Green_%26_White.jpg) |
+| Yercaud lake.jpg | Riju K | CC BY-SA 2.0 | [Yercaud lake.jpg](https://commons.wikimedia.org/wiki/File:Yercaud_lake.jpg) |
+
+| Lighting of Vidhana Soudha.jpg | Yashaswi.jayakumar | CC BY-SA 4.0 | [Lighting of Vidhana Soudha.jpg](https://commons.wikimedia.org/wiki/File:Lighting_of_Vidhana_Soudha.jpg) |
 ## Unsplash
 | Photo id | Link |
 | --- | --- |

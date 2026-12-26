@@ -18,9 +18,11 @@ a count, and each stay has its own page.
 - **A detail page for every stay**: photo gallery, description, amenities, host, similar stays.
 - **Runs with no API key.** Without a key the search uses the matching built into the site and
   the page shows "Smart matching". With a key it uses OpenAI (or Gemini) and names the model.
-- **Place-aware results.** A place in the sentence decides the answer. If there is no stay there
-  yet, the page says "No stays in Bangalore yet" and shows the closest stays by state or country,
-  never an unrelated one from somewhere else. Alternate names work: Bengaluru, Bombay, Kodagu.
+- **Place-aware results.** A place in the sentence decides the answer: search "Ooty" and you get
+  the stays in Ooty, not a castle in Germany. 117 stays cover 102 cities across India and a few
+  places abroad. If a place has no stay yet, the page says so and shows the closest stays by state
+  or country, never an unrelated one from somewhere else. Alternate names work: Bengaluru,
+  Bombay, Kodagu, Benares, Puducherry, Udhagamandalam, Vizag.
 - **Responsive**: the same pages work on a phone.
 
 ## Stack
@@ -81,7 +83,7 @@ which is fast and free but only understands words it knows. What you lose is the
 makes the search feel smart: a real reading of the sentence, and the written reason under each
 result.
 
-With a key, each search sends the catalogue (about 2,100 tokens for 41 stays) and asks for a
+With a key, each search sends the catalogue (about 5,100 tokens for 117 stays) and asks for a
 short JSON answer (about 350 tokens). At the current list price for `gpt-6-luna`
 ($0.10 per million input tokens, $0.50 per million output tokens) that is roughly $0.0004 per
 search, so a few hundred searches cost a few cents. Prices are on
@@ -117,7 +119,7 @@ wanderlust/
     photos.js             turns 'u:<id>' photo references into image URLs
     env.js                a 20-line .env reader (keeps dependencies at two)
   data/
-    listings.js           the 41 stays
+    listings.js           the 117 stays
     categories.js         the eight categories
   views/
     listings.ejs          home and listings grid

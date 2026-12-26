@@ -43,7 +43,7 @@ message with the request and a catalogue. One line per stay:
 ridge-house-manali | Ridge House | mountains | Manali, India | INR 6800/night | sleeps 4 | Mountain view, Fireplace, Kitchen, Wi-Fi, Free parking, Pet friendly
 ```
 
-Compact on purpose: 41 stays fit in about 2,100 tokens, which is what keeps a search cheap.
+Compact on purpose: 117 stays fit in about 5,100 tokens, which is what keeps a search cheap.
 
 **6. How do you stop the model from inventing stays?**
 
@@ -108,7 +108,7 @@ keeps you on the category you were browsing when you hit Apply.
 **14. Why filter on the server instead of in the browser?**
 
 Because the URL then means something. `/listings?maxPrice=5000&guests=4` can be bookmarked,
-shared or crawled, and the back button works. With 41 stays the cost is trivial; the same code
+shared or crawled, and the back button works. With 117 stays the cost is trivial; the same code
 becomes a `WHERE` clause when the data moves to a database.
 
 **15. How is the data stored, and how would you move it to a database?**
@@ -199,12 +199,12 @@ in. The prompt got much simpler once that schema existed.
 **26. What happens if someone searches for a city you do not have?**
 
 `lib/places.js` holds every city, state and country the catalogue covers, built from
-`data/listings.js`, plus the places people ask for that we do not cover yet (Bangalore, London,
-Delhi, Chennai...) mapped to their state and country. `detect()` finds the most specific place in
-the sentence, with aliases (Bengaluru/Bangalore, Bombay/Mumbai, Coorg/Kodagu). Search then answers
-at that level: stays in the city if we have them, otherwise a plain "No stays in Bangalore yet"
-and the closest stays in that state, then that country. It never fills the page with a
-high-rated stay from somewhere unrelated, which is what the earlier version did: with nothing
-scoring above zero it fell back to the top four by rating, so "Bangalore" returned a castle in
-Germany. The same guard sits in `lib/ai.js`: if the model picks a stay outside the place the
+`data/listings.js`, plus the places people ask for that we do not cover yet (Guwahati, London,
+Coimbatore...) mapped to their state and country. `detect()` finds the most specific place in
+the sentence, with aliases (Bengaluru/Bangalore, Bombay/Mumbai, Coorg/Kodagu, Benares/Varanasi,
+Udhagamandalam/Ooty). Search then answers at that level: stays in the city, otherwise a plain
+"No stays in Guwahati yet" and the closest stays in that state, then that country. It never
+fills the page with a high-rated stay from somewhere unrelated, which is what the earlier
+version did: with nothing scoring above zero it fell back to the top four by rating, so
+"Bangalore" returned a castle in Germany. The same guard sits in `lib/ai.js`: if the model picks a stay outside the place the
 sentence named, the place-aware matcher answers instead.
