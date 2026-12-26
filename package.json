@@ -1,0 +1,19 @@
+{
+  "name": "wanderlust",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WanderLust - a stays discovery app with natural-language search",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "check": "node scripts/check-links.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.19.2"
+  }
+}
