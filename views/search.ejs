@@ -29,7 +29,7 @@
   <div class="container">
     <div class="results-head">
       <div>
-        <h2 class="results-title"><%= results.length === 1 ? '1 stay' : results.length + ' stays' %><% if (place && !placeNotice) { %> in <%= place.name %><% } else if (results.length) { %> nearby<% } %></h2>
+        <h2 class="results-title"><%= results.length === 1 ? '1 stay' : results.length + ' stays' %><% if (place && !placeNotice) { %> in <%= place.name %><% } else if (place && results.length) { %> nearby<% } %></h2>
         <p class="results-sub"><%= placeNotice ? 'The closest stays we have right now' : 'Matched from your sentence' %></p>
       </div>
       <a class="back-link" href="/search"><i class="bi bi-arrow-left" aria-hidden="true"></i> New search</a>
