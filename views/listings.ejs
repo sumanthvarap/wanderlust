@@ -1,0 +1,71 @@
+<%- include('partials/head') %>
+
+<% if (showHero) { %>
+<section class="hero">
+  <div class="container hero-inner">
+    <p class="eyebrow">Stays, read in plain English</p>
+    <h1>Find a stay that fits the trip you are actually taking.</h1>
+    <p class="hero-sub">Describe it the way you would describe it to a friend. WanderLust reads the sentence, picks the stays, and tells you why each one fits.</p>
+
+    <form class="hero-search" action="/search" method="get" role="search">
+      <i class="bi bi-stars" aria-hidden="true"></i>
+      <input type="search" name="q" placeholder="quiet place in the mountains with a pool for two" aria-label="Describe the stay you want" required>
+      <button type="submit">Find stays</button>
+    </form>
+
+    <div class="hero-examples">
+      <span>Try:</span>
+      <a href="/search?q=quiet+place+in+the+mountains+for+two">quiet mountains for two</a>
+      <a href="/search?q=castle+stay+under+12000">castle under ₹12,000</a>
+      <a href="/search?q=houseboat+in+kerala+with+a+deck">kerala houseboat</a>
+      <a href="/search?q=farm+stay+with+a+pool+for+six+friends">farm with a pool</a>
+    </div>
+
+    <p class="hero-mode">
+      <% if (aiProvider.name === 'none') { %>
+        <i class="bi bi-cpu" aria-hidden="true"></i>
+        <span>Search is running in <strong>keyword mode</strong>: no API key is set, so the site matches words and filters itself. Everything still works.</span>
+      <% } else { %>
+        <i class="bi bi-stars" aria-hidden="true"></i>
+        <span>Search is running on <strong><%= aiProvider.name === 'openai' ? 'OpenAI' : 'Gemini' %> <%= aiProvider.model %></strong>, with keyword matching as the fallback.</span>
+      <% } %>
+    </p>
+  </div>
+</section>
+
+<%- include('partials/categories') %>
+<% } %>
+
+<section class="results-section">
+  <div class="container">
+    <div class="results-head">
+      <div>
+        <% if (activeCategory) { %>
+          <a class="back-link" href="/listings"><i class="bi bi-arrow-left" aria-hidden="true"></i> All stays</a>
+        <% } %>
+        <h1 class="results-title"><%= heading %></h1>
+        <p class="results-sub"><%= subheading %></p>
+      </div>
+      <p class="results-count"><strong><%= countLabel %></strong><% if (countLabel !== totalCount + ' stays') { %> of <%= totalCount %><% } %></p>
+    </div>
+
+    <%- include('partials/filters') %>
+
+    <% if (!listings.length) { %>
+      <div class="empty-state">
+        <i class="bi bi-binoculars" aria-hidden="true"></i>
+        <h2>No stays match those filters</h2>
+        <p>Try a wider price range or fewer guests.</p>
+        <a class="btn-primary-soft" href="<%= basePath %>">Clear filters</a>
+      </div>
+    <% } else { %>
+      <div class="stay-grid">
+        <% listings.forEach(function (listing) { %>
+          <%- include('partials/card', { listing: listing }) %>
+        <% }); %>
+      </div>
+    <% } %>
+  </div>
+</section>
+
+<%- include('partials/footer') %>

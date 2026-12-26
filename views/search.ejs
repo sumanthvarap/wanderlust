@@ -1,0 +1,83 @@
+<%- include('partials/head') %>
+
+<section class="search-head">
+  <div class="container">
+    <p class="eyebrow">AI search</p>
+    <h1><%= query ? 'Results for your sentence' : 'Describe the stay you want' %></h1>
+
+    <form class="hero-search" action="/search" method="get" role="search">
+      <i class="bi bi-stars" aria-hidden="true"></i>
+      <input type="search" name="q" value="<%= query %>" placeholder="quiet place in the mountains with a pool for two" aria-label="Describe the stay you want" required>
+      <button type="submit">Find stays</button>
+    </form>
+
+    <% if (empty) { %>
+      <div class="search-hints">
+        <p>Write it like a message, not a form. Some examples:</p>
+        <ul>
+          <% examples.forEach(function (example) { %>
+            <li><a href="/search?q=<%= encodeURIComponent(example) %>"><%= example %></a></li>
+          <% }); %>
+        </ul>
+      </div>
+    <% } %>
+  </div>
+</section>
+
+<% if (!empty) { %>
+<section class="results-section">
+  <div class="container">
+    <div class="ai-readout">
+      <div class="ai-readout-head">
+        <% if (mode === 'ai') { %>
+          <span class="mode-badge mode-ai"><i class="bi bi-stars" aria-hidden="true"></i> <%= provider.name === 'openai' ? 'OpenAI' : 'Gemini' %> · <%= provider.model %></span>
+        <% } else { %>
+          <span class="mode-badge mode-keyword"><i class="bi bi-cpu" aria-hidden="true"></i> Keyword mode<%= provider.name === 'none' ? ' · no API key set' : '' %></span>
+        <% } %>
+        <p class="ai-query">“<%= query %>”</p>
+      </div>
+
+      <% if (summary) { %>
+        <p class="ai-summary"><i class="bi bi-quote" aria-hidden="true"></i><%= summary %></p>
+      <% } %>
+
+      <% if (filters && (filters.category || filters.maxPrice || filters.minPrice || filters.guests || filters.amenities.length)) { %>
+        <div class="chip-row">
+          <span class="chip-label">Read as</span>
+          <% if (filters.category) { %>
+            <a class="chip" href="/category/<%= filters.category %>"><i class="bi bi-tag" aria-hidden="true"></i><%= categoryNames[filters.category] %></a>
+          <% } %>
+          <% if (filters.maxPrice) { %><span class="chip">up to <%= inr(filters.maxPrice) %></span><% } %>
+          <% if (filters.minPrice) { %><span class="chip">from <%= inr(filters.minPrice) %></span><% } %>
+          <% if (filters.guests) { %><span class="chip">sleeps <%= filters.guests %>+</span><% } %>
+          <% filters.amenities.forEach(function (amenity) { %><span class="chip"><%= amenity %></span><% }); %>
+        </div>
+      <% } %>
+
+      <% if (error) { %>
+        <p class="notice notice-warn"><i class="bi bi-exclamation-triangle" aria-hidden="true"></i> <%= error %></p>
+      <% } %>
+      <% if (note) { %>
+        <p class="notice"><i class="bi bi-info-circle" aria-hidden="true"></i> <%= note %></p>
+      <% } %>
+    </div>
+
+    <% if (!results.length) { %>
+      <div class="empty-state">
+        <i class="bi bi-binoculars" aria-hidden="true"></i>
+        <h2>No stays came back</h2>
+        <p>Try describing it differently, or start from a category.</p>
+        <a class="btn-primary-soft" href="/listings">Browse all stays</a>
+      </div>
+    <% } else { %>
+      <div class="stay-grid">
+        <% results.forEach(function (result) { %>
+          <%- include('partials/card', { listing: result.listing, why: result.why }) %>
+        <% }); %>
+      </div>
+    <% } %>
+  </div>
+</section>
+<% } %>
+
+<%- include('partials/footer') %>

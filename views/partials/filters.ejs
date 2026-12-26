@@ -1,0 +1,33 @@
+<form class="filter-bar" method="get" action="<%= basePath %>" aria-label="Filter stays">
+  <div class="filter-field">
+    <label for="minPrice">Min price</label>
+    <div class="input-wrap"><span>₹</span><input id="minPrice" name="minPrice" type="number" min="0" step="500" placeholder="Any" value="<%= filters.minPrice %>"></div>
+  </div>
+  <div class="filter-field">
+    <label for="maxPrice">Max price</label>
+    <div class="input-wrap"><span>₹</span><input id="maxPrice" name="maxPrice" type="number" min="0" step="500" placeholder="Any" value="<%= filters.maxPrice %>"></div>
+  </div>
+  <div class="filter-field">
+    <label for="guests">Guests</label>
+    <select id="guests" name="guests">
+      <option value="">Any</option>
+      <% [1, 2, 3, 4, 5, 6, 8].forEach(function (n) { %>
+        <option value="<%= n %>" <%= String(filters.guests) === String(n) ? 'selected' : '' %>><%= n %>+</option>
+      <% }); %>
+    </select>
+  </div>
+  <div class="filter-field">
+    <label for="sort">Sort</label>
+    <select id="sort" name="sort">
+      <option value="recommended" <%= filters.sort === 'recommended' ? 'selected' : '' %>>Recommended</option>
+      <option value="price-asc" <%= filters.sort === 'price-asc' ? 'selected' : '' %>>Price: low to high</option>
+      <option value="price-desc" <%= filters.sort === 'price-desc' ? 'selected' : '' %>>Price: high to low</option>
+      <option value="rating" <%= filters.sort === 'rating' ? 'selected' : '' %>>Top rated</option>
+      <option value="guests" <%= filters.sort === 'guests' ? 'selected' : '' %>>Sleeps the most</option>
+    </select>
+  </div>
+  <div class="filter-actions">
+    <button type="submit" class="btn-apply">Apply</button>
+    <a class="btn-clear" href="<%= basePath %>">Clear</a>
+  </div>
+</form>

@@ -1,0 +1,19 @@
+<article class="stay-card">
+  <a class="stay-link" href="/listings/<%= listing.id %>">
+    <div class="stay-thumb">
+      <img src="<%= photo(listing.photos[0], 800) %>" alt="<%= listing.title %> in <%= listing.city %>" loading="lazy" width="800" height="600">
+      <span class="stay-tag"><%= categoryNames[listing.category] %></span>
+    </div>
+    <div class="stay-body">
+      <div class="stay-top">
+        <h3><%= listing.title %></h3>
+        <span class="stay-rating"><i class="bi bi-star-fill" aria-hidden="true"></i> <%= listing.rating.toFixed(2) %></span>
+      </div>
+      <p class="stay-place"><%= listing.city %>, <%= listing.region %></p>
+      <p class="stay-price"><strong><%= inr(listing.price) %></strong> <span>/ night</span> <span class="dot">·</span> sleeps <%= listing.guests %></p>
+    </div>
+  </a>
+  <% if (typeof why !== 'undefined' && why) { %>
+    <p class="stay-why"><i class="bi bi-stars" aria-hidden="true"></i><span><%= why %></span></p>
+  <% } %>
+</article>

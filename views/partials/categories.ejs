@@ -1,0 +1,17 @@
+<section class="category-section" aria-labelledby="categories-heading">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="categories-heading">Trending categories</h2>
+      <p>Eight ways to start. Each one opens its own page of stays.</p>
+    </div>
+    <div class="category-grid">
+      <% categories.forEach(function (category) { %>
+        <a class="category-card" href="/category/<%= category.slug %>">
+          <span class="category-icon"><i class="bi <%= category.icon %>" aria-hidden="true"></i></span>
+          <span class="category-name"><%= category.name %></span>
+          <span class="category-count"><%= categoryCounts[category.slug] || 0 %> stays</span>
+        </a>
+      <% }); %>
+    </div>
+  </div>
+</section>
