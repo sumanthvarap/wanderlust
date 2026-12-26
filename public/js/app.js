@@ -20,6 +20,24 @@
     if (menu && menu.open && !menu.contains(event.target)) menu.open = false;
   });
 
+  // Give every search submit a visible working state, so a tap never looks dead.
+  var searchForms = document.querySelectorAll('.hero-search, .nav-search');
+  Array.prototype.forEach.call(searchForms, function (searchForm) {
+    searchForm.addEventListener('submit', function () {
+      var button = searchForm.querySelector('button[type="submit"]');
+      if (!button) return;
+      searchForm.classList.add('is-busy');
+      searchForm.setAttribute('aria-busy', 'true');
+      button.classList.add('is-busy');
+      button.textContent = 'Searching...';
+      // Disable on the next tick: some browsers drop the submit if the button
+      // is disabled inside the submit handler.
+      window.setTimeout(function () {
+        button.disabled = true;
+      }, 0);
+    });
+  });
+
   // If someone types a min price above the max price, swap them on submit.
   var form = document.querySelector('.filter-bar');
   if (form) {
